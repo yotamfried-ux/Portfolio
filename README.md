@@ -1,3 +1,5 @@
+> **[INFRASTRUCTURE.md](INFRASTRUCTURE.md) (2026-12-11):** Migrated from Vercel to **Google Cloud Run** (`portfolio-staging` in `d2r-management`).
+
 # Portfolio
 
 A bilingual Next.js portfolio for applied AI, product engineering, and data projects. English uses the root routes. Hebrew uses `/he` with a right-to-left document direction.

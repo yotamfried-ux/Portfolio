@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "project_name": "Portfolio",
+  "repository": "yotamfried-ux/Portfolio",
+  "last_verified": "2026-12-11",
+  "classification": "MIGRATED",
+  "gcp_project_ids": [
+    "d2r-management",
+    "d2r-portfolio"
+  ],
+  "active_providers": [
+    {
+      "layer": "Application Hosting",
+      "name": "Google Cloud Run",
+      "resource": "portfolio-staging (us-central1, in d2r-management)",
+      "status": "ACTIVE"
+    },
+    {
+      "layer": "Secrets",
+      "name": "Google Secret Manager",
+      "resource": "PUBLIC_CONTACT_EMAIL (in d2r-management)",
+      "status": "ACTIVE"
+    },
+    {
+      "layer": "CI/CD",
+      "name": "GitHub Actions",
+      "resource": ".github/workflows/ci.yml",
+      "status": "ACTIVE"
+    }
+  ],
+  "retired_providers": [
+    {
+      "name": "Vercel",
+      "status": "RETIRED",
+      "note": "Migrated from Vercel Pro to Cloud Run portfolio-staging."
+    }
+  ],
+  "required_env_vars": [
+    "PUBLIC_CONTACT_EMAIL"
+  ],
+  "evidence": [
+    "gcloud run services list --project=d2r-management"
+  ],
+  "unresolved_questions": [
+    "Custom domain cutover (portfolio.d2ryf.com); d2r-portfolio GCP project is currently unused/reserved."
+  ]
+}
