@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project_name": "Portfolio",
   "repository": "yotamfried-ux/Portfolio",
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-12",
   "classification": "MIGRATED",
   "gcp_project_ids": [
     "d2r-management",
@@ -31,8 +31,8 @@
   "retired_providers": [
     {
       "name": "Vercel",
-      "status": "RETIRED",
-      "note": "Migrated from Vercel Pro to Cloud Run portfolio-staging."
+      "status": "RETIRED_DISCONNECTED",
+      "note": "Migrated to Cloud Run portfolio-staging (portfolio.d2ryf.com -> ghs.googlehosted.com). Git integration disconnected and Preview Branch Tracking disabled."
     }
   ],
   "required_env_vars": [
@@ -42,6 +42,6 @@
     "gcloud run services list --project=d2r-management"
   ],
   "unresolved_questions": [
-    "Custom domain cutover (portfolio.d2ryf.com); d2r-portfolio GCP project is currently unused/reserved."
+    "d2r-portfolio GCP project is currently unused/reserved."
   ]
 }

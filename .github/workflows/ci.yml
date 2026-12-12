@@ -26,6 +26,10 @@ jobs:
         with:
           node-version: '24'
           cache: npm
+      - name: Check no retired provider config
+        run: |
+          if [ -f vercel.json ]; then echo "ERROR: vercel.json is retired"; exit 1; fi
+          if grep -qE '"@supabase/(ssr|supabase-js)"' package.json; then echo "ERROR: Supabase client dependency is retired"; exit 1; fi
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
