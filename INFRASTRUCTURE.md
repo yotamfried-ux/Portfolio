@@ -1,6 +1,6 @@
 # Portfolio Infrastructure Contract (Canonical)
 
-**Last Verified:** 2026-12-11
+**Last Verified:** 2026-12-12
 **Classification:** `MIGRATED`
 **Purpose:** Personal & engineering portfolio web application (portfolio.d2ryf.com).
 **GCP Project(s):** `d2r-management`, `d2r-portfolio`
@@ -19,7 +19,7 @@
 
 ## 2. Retired / Superseded Providers
 
-- **Vercel** (`RETIRED`): Migrated from Vercel Pro to Cloud Run portfolio-staging.
+- **Vercel** (`RETIRED_DISCONNECTED`): Migrated to Cloud Run `portfolio-staging` (`portfolio.d2ryf.com` CNAMEs to `ghs.googlehosted.com`). Git integration disconnected and Preview Branch Tracking disabled.
 
 ---
 
@@ -43,4 +43,4 @@
 
 ## 6. Unresolved Questions / Limitations
 
-- Custom domain cutover (portfolio.d2ryf.com); d2r-portfolio GCP project is currently unused/reserved.
+- `d2r-portfolio` GCP project is currently unused/reserved.
