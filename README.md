@@ -26,9 +26,9 @@ Playwright runs against the production build. Set `PLAYWRIGHT_CHROMIUM_PATH` to 
 
 ## Deployment and contact
 
-The Vercel project `portfolio` is linked to this private GitHub repository under `yotamfried-7101's projects`. It uses the Next.js preset, repository root, and `main` as its production branch. Push changes to the feature branch for Git-integrated previews and use the branch's deployment link to review the latest build.
+The service is deployed on Google Cloud Run (`portfolio-staging` in GCP project `d2r-management`, `us-central1`).
 
-The Namecheap `portfolio` CNAME resolves to `cname.vercel-dns.com.` Vercel's domain configuration check reported no conflict and recommended that same value. Vercel can assign `portfolio.d2ryf.com` to the review branch for a stable preview URL. Verify the domain and TLS in the project. Switch the domain to the production branch after owner approval. Preview responses and robots settings discourage indexing.
+The Namecheap `portfolio` CNAME resolves to `ghs.googlehosted.com.`, mapped via Cloud Run Domain Mapping to `portfolio.d2ryf.com` with managed TLS. Set `APP_ENV=preview` for non-production environments to discourage search indexing via `X-Robots-Tag` and `robots.txt`.
 
 `SITE_URL` sets the canonical root, which defaults to `https://portfolio.d2ryf.com`. The owner-approved public address is the default in `src/lib/contact.ts`; `PUBLIC_CONTACT_EMAIL` overrides it. Rebuild after changing either value. The visitor composes a draft in the browser and sends from their email app. The website stores no submissions. Optional direct sending: set `RESEND_API_KEY` and `CONTACT_TO_EMAIL` (and optionally `CONTACT_FROM_EMAIL`) and the form posts to `/api/contact`, which validates, rate-limits, and sends through Resend; without both variables the draft flow above is used. Without an approved address, the draft can be copied locally. With one, the contact page also shows it with a copy button. `PUBLIC_LINKEDIN_URL` and `PUBLIC_CV_URL` (https only) add LinkedIn and CV links to About and Contact; they are hidden when unset. The ETL example is kept in the data but hidden (`hidden: true` in `src/lib/projects.ts`) until it is ready.
 
