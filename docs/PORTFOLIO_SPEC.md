@@ -51,7 +51,7 @@ Professional training: **Data Analyst professional training certificate, Technio
 - Security: no secrets in client bundles, no private GitHub tokens or URLs in generated HTML, safe form handling and validation, no sensitive logs. GitHub source links optional and **off by default**; never surface private repos publicly.
 - Accessibility: WCAG 2.2 AA target, keyboard navigation, focus visibility, alt text, contrast, reduced motion, captions/transcripts when videos arrive.
 - Testing: lint, typecheck, unit/component tests for project data and media fallbacks, Playwright smoke E2E for home/projects/case studies/contact, responsive and RTL checks. CI required before production deployment.
-- Deployment: Vercel, existing domain **subdomain not yet specified**; configure via environment and document DNS steps, do not invent a hostname or change DNS without approval.
+- Deployment: Google Cloud Run (`portfolio-staging` in `d2r-management`), custom domain `portfolio.d2ryf.com` via Namecheap CNAME to `ghs.googlehosted.com`.
 
 ## 7. Content integrity and evidence
 - Review repository documentation and actual working implementations before writing project-specific claims. Treat any README claims as unverified until corroborated by tests, demos or owner-provided evidence.
@@ -60,7 +60,7 @@ Professional training: **Data Analyst professional training certificate, Technio
 - Public portfolio must never expose proprietary code, secrets, internal URLs, private user data, or unreleased internal dashboards.
 
 ## 8. Phased implementation and acceptance
-**Phase 1 — Build now:** inspect repo; scaffold app; design system; complete responsive EN/HE pages; five project entries; interactive illustrative modules; poster-first media slots; contact mechanism; SEO/accessibility; tests/CI; Vercel preview. Provide screenshots and deployed preview for owner review.
+**Phase 1 — Build now:** inspect repo; scaffold app; design system; complete responsive EN/HE pages; five project entries; interactive illustrative modules; poster-first media slots; contact mechanism; SEO/accessibility; tests/CI; Cloud Run preview. Provide screenshots and deployed preview for owner review.
 **Phase 1.5 — Content verification:** validate claims and assets; collect missing churn/ETL repo mapping, Technion certificate details, public contact information, résumé, and chosen subdomain. Do not fabricate to fill gaps.
 **Phase 2 — Videos later:** produce real recordings and optional Google AI-generated cinematic segments, edit, encode, add captions, populate media manifest, test performance, deploy.
 **Phase 3 — Polish:** analytics only with consent/privacy compliance, performance optimization, conversion and recruiter UX review.

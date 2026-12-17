@@ -18,7 +18,7 @@ const config: NextConfig = {
         { key: 'X-Content-Type-Options', value: 'nosniff' },
         { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
         { key: 'X-Frame-Options', value: 'DENY' },
-        ...((process.env.VERCEL_ENV === 'preview' || process.env.VERCEL_ENV === 'development')
+        ...((process.env.APP_ENV === 'preview' || process.env.NODE_ENV === 'development')
           ? [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] : []),
       ],
     }]
